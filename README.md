@@ -1,1 +1,2 @@
-# car-rental-system-2
+# CarRental
+Car rental management website based on php as a backend for univ web project
